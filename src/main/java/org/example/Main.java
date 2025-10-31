@@ -1,12 +1,12 @@
 package org.example;
 
 import java.util.Scanner;
-import org.example.core.TextEncryptor;
+import org.example.core.CryptographicManager;
 
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        TextEncryptor te = new TextEncryptor();
+        CryptographicManager cm = new CryptographicManager();
 
         label:
         while(true) {
@@ -17,14 +17,14 @@ public class Main {
                 int userChoice = Integer.parseInt(sc.nextLine());
                 switch (userChoice) {
                     case 1:
-                        System.out.println("\nВведите послание для зашифровки: ");
-                        String phraseToEncrypt = sc.nextLine();
-                        System.out.printf("\nЗашифрованная версия вашего послания: %s.\n", te.encrypt(phraseToEncrypt));
+                        System.out.println("\nВведите текст для зашифровки: ");
+                        String textToEncrypt = sc.nextLine();
+                        System.out.printf("\nЗашифрованная версия вашего текста: %s.\n", cm.getEncrypt(textToEncrypt));
                         break;
                     case 2:
-                        System.out.println("\nВведите послание для расшифровки (формат → xxxx-xxxx-... и т.д.): ");
-                        String phraseToDecrypt = sc.nextLine();
-                        System.out.printf("\nРасшифрованная версия вашего послания: %s.\n", te.decrypt(phraseToDecrypt));
+                        System.out.println("\nВведите текст для расшифровки (формат → xxxx-xxxx-... и т.д.): ");
+                        String textToDecrypt = sc.nextLine();
+                        System.out.printf("\nРасшифрованная версия вашего текста: %s.\n", cm.getDecrypt(textToDecrypt));
                         break;
                     case 3:
                         System.out.println("\nПрограмма завершена!");

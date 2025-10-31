@@ -1,6 +1,6 @@
 package org.example.core.constants;
 
-public final class EncryptorConstants {
+public class CryptographicConstants {
     public static final String ENGLISH_LETTERS_LOWER = "abcdefghijklmnopqrstuvwxyz";
     public static final String ENGLISH_LETTERS_UPPER = ENGLISH_LETTERS_LOWER.toUpperCase();
     public static final String RUSSIAN_LETTERS_LOWER = "абвгдеёжзийклмнопрстуфхцчшщъыьэюя";
